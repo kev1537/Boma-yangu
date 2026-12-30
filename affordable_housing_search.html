@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Affordable Housing Search - illustrative housing listings for demonstration and research.">
+  <title>Affordable Housing Search</title>
+  <style>
+    :root {
+      --green: #075b3a;
+      --dark: #17352a;
+      --muted: #65716b;
+      --paper: #f6f6f2;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #202820;
+      background: var(--paper);
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px clamp(20px, 6vw, 76px);
+      background: var(--white);
+      box-shadow: 0 2px 12px rgba(0,0,0,.06);
+    }
+    .brand { color: var(--green); font-size: 23px; font-weight: 750; }
+    nav a {
+      color: #26342d;
+      text-decoration: none;
+      font-weight: 600;
+      margin-left: 22px;
+    }
+    .notice {
+      padding: 11px 20px;
+      text-align: center;
+      color: #634b08;
+      background: #fff1c9;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .hero {
+      padding: 66px clamp(20px, 7vw, 90px) 70px;
+      background: linear-gradient(110deg, #f2f0e9, #e9efe9);
+    }
+    .eyebrow {
+      color: #68736d;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+    }
+    h1 {
+      max-width: 760px;
+      margin: 20px 0 16px;
+      color: #17251e;
+      font-size: clamp(38px, 6vw, 64px);
+      line-height: 1.08;
+    }
+    .hero p {
+      max-width: 650px;
+      color: #4d5a53;
+      font-size: 18px;
+      line-height: 1.65;
+    }
+    .button {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 15px 25px;
+      border-radius: 8px;
+      background: var(--green);
+      color: white;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    main { padding: 48px clamp(20px, 6vw, 76px) 70px; }
+    .section-heading { margin-bottom: 26px; }
+    h2 { margin: 0 0 9px; font-size: clamp(27px, 4vw, 36px); }
+    .section-heading p { margin: 0; color: var(--muted); line-height: 1.5; }
+    .listings {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 23px;
+    }
+    .card {
+      overflow: hidden;
+      background: white;
+      border-radius: 13px;
+      box-shadow: 0 5px 20px rgba(24, 48, 35, .08);
+    }
+    .card img {
+      display: block;
+      width: 100%;
+      height: 205px;
+      object-fit: cover;
+      background: #dfe5df;
+    }
+    .details { padding: 19px; }
+    .tag {
+      display: inline-block;
+      padding: 5px 9px;
+      border-radius: 20px;
+      color: #075b3a;
+      background: #e8f3ec;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .4px;
+    }
+    h3 { margin: 12px 0 8px; font-size: 19px; }
+    .location, .features { color: var(--muted); font-size: 14px; line-height: 1.5; }
+    .price { margin-top: 15px; color: var(--green); font-size: 21px; font-weight: 750; }
+    .price-note { margin-top: 5px; color: #77817b; font-size: 11px; }
+    footer {
+      padding: 25px 20px;
+      color: #eaf3ed;
+      background: var(--dark);
+      text-align: center;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+    @media (max-width: 560px) {
+      header { align-items: flex-start; flex-direction: column; }
+      nav a { margin: 0 18px 0 0; }
+      .hero { padding-top: 48px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Affordable Housing Search</div>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#houses">Available houses</a>
+    </nav>
+  </header>
+
+  <div class="notice">
+    Independent demonstration page. Listings, locations and prices below are illustrative only;
+    they are not verified offers or an official government housing service.
+  </div>
+
+  <section class="hero" id="home">
+    <div class="eyebrow">Housing search • Kenya</div>
+    <h1>Explore homes and compare housing options</h1>
+    <p>
+      Browse sample apartment and family-home listings from different counties.
+      This demonstration page is designed to show how a housing search website may look.
+    </p>
+    <a class="button" href="#houses">View available houses&nbsp; →</a>
+  </section>
+
+  <main id="houses">
+    <div class="section-heading">
+      <h2>Available houses</h2>
+      <p>Sample listings with illustrative images and prices.</p>
+    </div>
+
+    <section class="listings" aria-label="Sample housing listings">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1460317442991-0ec209397118?w=1000&auto=format&fit=crop&q=85"
+             alt="Modern multi-storey apartment building">
+        <div class="details">
+          <span class="tag">Sample listing</span>
+          <h3>Studio apartment</h3>
+          <p class="location">Nairobi County</p>
+          <p class="features">Studio • Apartment living • Contemporary design</p>
+          <div class="price">KSh 1,200,000</div>
+          <div class="price-note">Illustrative price — not an actual offer</div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1000&auto=format&fit=crop&q=85"
+             alt="Residential apartment complex">
+        <div class="details">
+          <span class="tag">Sample listing</span>
+          <h3>One-bedroom apartment</h3>
+          <p class="location">Nakuru County</p>
+          <p class="features">1 bedroom • Apartment • Modern layout</p>
+          <div class="price">KSh 1,800,000</div>
+          <div class="price-note">Illustrative price — not an actual offer</div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1000&auto=format&fit=crop&q=85"
+             alt="Modern detached residential home">
+        <div class="details">
+          <span class="tag">Sample listing</span>
+          <h3>Two-bedroom home</h3>
+          <p class="location">Kisumu County</p>
+          <p class="features">2 bedrooms • Family-friendly layout</p>
+          <div class="price">KSh 2,500,000</div>
+          <div class="price-note">Illustrative price — not an actual offer</div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1000&auto=format&fit=crop&q=85"
+             alt="Bright modern house interior">
+        <div class="details">
+          <span class="tag">Sample listing</span>
+          <h3>Three-bedroom family home</h3>
+          <p class="location">Uasin Gishu County</p>
+          <p class="features">3 bedrooms • Family home • Spacious design</p>
+          <div class="price">KSh 3,500,000</div>
+          <div class="price-note">Illustrative price — not an actual offer</div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <strong>Affordable Housing Search</strong><br>
+    Independent demonstration website for research and educational purposes.<br>
+    No applications, payments or housing bookings are accepted on this page.
+  </footer>
+</body>
+</html>
